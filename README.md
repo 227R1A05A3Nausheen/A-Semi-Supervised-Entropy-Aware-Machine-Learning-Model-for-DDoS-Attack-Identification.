@@ -1,0 +1,2 @@
+# A-Semi-Supervised-Entropy-Aware-Machine-Learning-Model-for-DDoS-Attack-Identification.
+Distributed Denial of Service (DDoS) attacks represent one of the most serious threats to modern network infrastructures. Unlike traditional denial-of-service attacks that originate from a single source, DDoS attacks leverage multiple compromised systems (often part of botnets) to generate massive volumes of malicious traffic. 
